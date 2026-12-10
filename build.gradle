@@ -15,19 +15,19 @@ repositories {
 
 dependencies {
     testImplementation 'junit:junit:4.13.2'
-    testImplementation 'com.jayway.jsonpath:json-path:2.10.0'
+    testImplementation 'com.jayway.jsonpath:json-path:2.4.0'
     testImplementation 'org.mockito:mockito-core:4.2.0'
 } 
 
 subprojects {
-    tasks.withType(Javadoc).configureEach { enabled = false }
+    tasks.withType(Javadoc).all { enabled = false }
 }
 
 group = 'org.json'
-version = '20251224'
+version = '20240205'
 description = 'JSON in Java'
 
-configurations.configureEach {
+configurations.all {
 }
 
 java {
@@ -43,12 +43,12 @@ java {
 
 publishing {
     publications {
-        register("maven", MavenPublication) {
-            from components.java
+        maven(MavenPublication) {
+            from(components.java)
         }
     }
 }
 
-tasks.withType(JavaCompile).configureEach {
+tasks.withType(JavaCompile) {
     options.encoding = 'UTF-8'
 }
