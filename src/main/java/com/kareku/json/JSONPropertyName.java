@@ -4,11 +4,10 @@ package com.kareku.json;
 Public Domain.
 */
 
-import static java.lang.annotation.ElementType.METHOD;
-import static java.lang.annotation.RetentionPolicy.RUNTIME;
-
 import java.lang.annotation.Documented;
+import static java.lang.annotation.ElementType.METHOD;
 import java.lang.annotation.Retention;
+import static java.lang.annotation.RetentionPolicy.RUNTIME;
 import java.lang.annotation.Target;
 
 /**
@@ -21,7 +20,8 @@ import java.lang.annotation.Target;
 @Target({METHOD})
 public @interface JSONPropertyName {
     /**
-     * The value of the JSON property.
+     * The name of the property
+     * 
      * @return The name of the property as to be used in the JSON Object.
      */
     String value();

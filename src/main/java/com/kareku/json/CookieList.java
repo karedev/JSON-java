@@ -10,12 +10,9 @@ Public Domain.
  * @version 2015-12-09
  */
 public class CookieList {
-
     /**
-     * Constructs a new CookieList object.
-     * @deprecated (Utility class cannot be instantiated)
+     * Default constructor
      */
-    @Deprecated
     public CookieList() {
     }
 
